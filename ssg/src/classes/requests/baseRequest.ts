@@ -1,8 +1,6 @@
 import type { HttpRequest } from 'src/interfaces/httpRequest'
 import type HttpResponse from 'src/interfaces/httpResponse'
 
-export const HEADER_USER_AGENT = 'User-Agent'
-
 export function getCookies(data: HttpResponse | string): Record<string, string | undefined> {
   const cookies: Record<string, string | undefined> = {}
   let cookieData: string | string[]

@@ -11,7 +11,7 @@ const { configure } = require('quasar/wrappers')
 const NodePolyfillPlugin = require('node-polyfill-webpack-plugin')
 const ESLintPlugin = require('eslint-webpack-plugin')
 
-module.exports = configure(function (ctx) {
+module.exports = configure(function(ctx) {
   return {
     // https://quasar.dev/quasar-cli/supporting-ts
     supportTS: {
@@ -126,7 +126,7 @@ module.exports = configure(function (ctx) {
       manifest: {
         name: 'yentis.github.io',
         short_name: 'yentis.github.io',
-        description: "Yentis' static site",
+        description: 'Yentis\' static site',
         display: 'standalone',
         orientation: 'portrait',
         background_color: '#ffffff',
@@ -161,43 +161,8 @@ module.exports = configure(function (ctx) {
       },
     },
 
-    // Full list of options: https://quasar.dev/quasar-cli/developing-cordova-apps/configuring-cordova
-    cordova: {
-      // noIosLegacyBuildFlag: true, // uncomment only if you know what you are doing
-    },
-
-    // Full list of options: https://quasar.dev/quasar-cli/developing-capacitor-apps/configuring-capacitor
-    capacitor: {
-      hideSplashscreen: true,
-    },
-
-    // Full list of options: https://quasar.dev/quasar-cli/developing-electron-apps/configuring-electron
-    electron: {
-      bundler: 'packager', // 'packager' or 'builder'
-
-      packager: {
-        // https://github.com/electron-userland/electron-packager/blob/master/docs/api.md#options
-        // OS X / Mac App Store
-        // appBundleId: '',
-        // appCategoryType: '',
-        // osxSign: '',
-        // protocol: 'myapp://path',
-        // Windows only
-        // win32metadata: { ... }
-      },
-
-      builder: {
-        // https://www.electron.build/configuration/configuration
-
-        appId: 'yentis.github.io',
-      },
-
-      // More info: https://quasar.dev/quasar-cli/developing-electron-apps/node-integration
-      nodeIntegration: true,
-    },
-
     ssg: {
-      routes: ['/emotes', '/mangalist', '/mangareader', '/mangareader/redirect', '/mudae', '/p5sfusion'],
+      routes: ['/emotes', '/mangalist', '/mudae', '/p5sfusion'],
     },
   }
 })

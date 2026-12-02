@@ -1,11 +1,10 @@
-import type { LinkingSiteType } from '../enums/linkingSiteEnum'
 import { Status } from '../enums/statusEnum'
 import type { SiteType } from '../enums/siteEnum'
 
 export class Manga {
   url: string
   altSources: Record<string, string> | undefined
-  site: SiteType | LinkingSiteType
+  site: SiteType
   chapter = 'Unknown'
   chapterNum = 0
   chapterUrl = ''
@@ -47,7 +46,7 @@ export class Manga {
     return newManga
   }
 
-  constructor(url: string, site: SiteType | LinkingSiteType) {
+  constructor(url: string, site: SiteType) {
     this.url = url
     this.site = site
     this.linkedSites = {}

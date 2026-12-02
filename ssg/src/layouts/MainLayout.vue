@@ -61,43 +61,38 @@ const pagesData = [
   {
     title: 'Emote List',
     icon: 'sentiment_satisfied_alt',
-    link: 'https://yentis.github.io/emotes'
+    link: 'https://yentis.github.io/emotes',
   },
   {
     title: 'Manga List',
     icon: 'list',
-    link: 'https://yentis.github.io/mangalist?id=2059191'
-  },
-  {
-    title: 'Manga Reader',
-    icon: 'library_books',
-    link: 'https://yentis.github.io/mangareader'
+    link: 'https://yentis.github.io/mangalist?id=2059191',
   },
   {
     title: 'Mudae Visualizer',
     icon: 'calculate',
-    link: 'https://yentis.github.io/mudae'
+    link: 'https://yentis.github.io/mudae',
   },
   {
     title: 'Persona 5 Strikers Fusion',
     icon: 'calculate',
-    link: 'https://yentis.github.io/p5sfusion'
-  }
+    link: 'https://yentis.github.io/p5sfusion',
+  },
 ]
 
 export default defineComponent({
   name: 'MainLayout',
   components: { Navigation },
 
-  setup () {
+  setup() {
     const leftDrawerOpen = ref(false)
     const { toggleDarkMode } = useSettings()
 
     return {
       leftDrawerOpen,
       pages: pagesData,
-      toggleDarkMode
+      toggleDarkMode,
     }
-  }
+  },
 })
 </script>

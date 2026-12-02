@@ -3,7 +3,7 @@ import { nextTick, onMounted, ref, watch } from 'vue'
 import WindowSize from '../classes/windowSize'
 import { stateManager } from 'src/store/store-reader'
 
-export default function useWindowSize(): { windowSize: Ref<WindowSize> } {
+function useWindowSize(): { windowSize: Ref<WindowSize> } {
   const windowSize: Ref<WindowSize> = ref(new WindowSize())
   const getWindowSize = (): void => {
     windowSize.value = new WindowSize(window.innerWidth, window.innerHeight)

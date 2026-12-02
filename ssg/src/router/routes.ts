@@ -10,7 +10,6 @@ const routes: RouteRecordRaw[] = [
       { path: 'mudae', name: 'Mudae Visualizer', component: () => import('pages/Mudae.vue') },
       { path: 'p5sfusion', name: 'Persona 5 Strikers Fusion', component: () => import('pages/P5SFusion.vue') },
       { path: 'mangalist', name: 'Manga List', component: () => import('pages/MangaList.vue') },
-      { path: 'mangareader/:redirect(.*)?', name: 'Manga Reader', component: () => import('pages/MangaReader.vue') },
     ],
   },
 
